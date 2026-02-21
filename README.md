@@ -1,4 +1,4 @@
 kamike.divide
 =============
 
-seperate real table to virtual table in database,just like taobao tddl.
+separate real table to virtual table in database,just like taobao tddl.
